@@ -1,3 +1,30 @@
+# CE comparison run 3/27/2022
+screen -S ce-run-bk-03272022
+Crtl-A d
+screen -x ce-run-bk-03272022
+grep site /opt/asimily/automation/ansible/site_setup/hosts/cloud_hosts_ce
+grep _tag /opt/asimily/automation/ansible/site_setup/hosts/cloud_hosts_ce
+cat /opt/asimily/automation/ansible/site_setup/ymls/ce_cmprsn_role.yml
+grep MAIN_DIR /opt/asimily/automation/ansible/site_setup/genric_runner.sh
+grep sites_active /opt/asimily/automation/ansible/site_setup/genric_runner.sh
+cd /opt/asimily/automation/ansible/site_setup/
+bash genric_runner.sh -a 1 -x ce_cmprsn_role.yml
+
+ 1966  cd /opt/asimily/automation/ansible/site_setup/hosts
+ 1968  vim cloud_hosts_ce
+ 1969  cd /opt/asimily/automation/ansible/site_setup/run_ce/vars
+ 1975  cat main.yml
+ 1976  cp main.yml  /tmp/main.yml.bkbak
+ 1978  cd ..
+ 1980  cd vars/
+ 1982  cd /opt/asimily/automation/ansible/site_setup/ymls
+ 1984  vim ce_cmprsn_role.yml
+ 1995  screen -ls ce
+ 1996  screen -x 6089.ce-run-bk-03272022
+ 1997  screen -ls ce
+ 1998  screen -x 6111.ce-run-bk-03272022
+
+
 ### **Commands:**
  screen -x ce-c
 
