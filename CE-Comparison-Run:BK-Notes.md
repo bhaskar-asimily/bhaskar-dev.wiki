@@ -68,3 +68,4 @@ scp /tmp/inova_baseline_result.csv pranalin@34.94.136.156:/tmp
 Reference:
 https://github.com/AsimilyInc/automation/wiki/CE-Comparison
 
+https://docs.google.com/document/d/1G290_0wTuFKPF325kduppCPnRd9q9keasXDXlJZWnYk/edit#
