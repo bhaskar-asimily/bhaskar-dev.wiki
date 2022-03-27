@@ -34,7 +34,7 @@
   vim ce_cmprsn_role.yml
  
 
-
+# Main Instructions Satrt Here:
 
 Vim Connect to the deployment server:
 ssh foo@10.16.1.3
