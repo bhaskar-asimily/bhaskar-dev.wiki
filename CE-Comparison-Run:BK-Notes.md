@@ -1,3 +1,39 @@
+### **Commands:**
+ screen -x ce-c
+
+ vim cloud_hosts_ce
+  cd ../ymls/
+ ls -lrt
+  vim ce_cmprsn_role.yml
+ cd ../run_ce/vars/
+  vim main.yml
+ cd ../../
+ vim hosts/cloud_hosts_ce
+ bash genric_runner.sh -a 1 -x ce_cmprsn_role.yml
+  ls
+ screen -x ce
+ screen -x ce-c
+ bash genric_runner.sh -a 1 -x ce_cmprsn_role.yml
+ exit
+  cd /opt/asimily/automation/ansible/site_setup/hosts
+
+ vim cloud_hosts_ce
+ cd /opt/asimily/automation/ansible/site_setup/run_ce/vars
+
+  vim main.yml
+
+  cat main.yml
+  cp main.yml  /tmp/main.yml.bkbak
+ 
+  cd ..
+ 
+ cd vars/
+
+ cd /opt/asimily/automation/ansible/site_setup/ymls
+
+  vim ce_cmprsn_role.yml
+ 
+
 
 
 Vim Connect to the deployment server:
