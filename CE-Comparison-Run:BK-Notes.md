@@ -8,6 +8,8 @@ cat /opt/asimily/automation/ansible/site_setup/ymls/ce_cmprsn_role.yml
 grep MAIN_DIR /opt/asimily/automation/ansible/site_setup/genric_runner.sh
 grep sites_active /opt/asimily/automation/ansible/site_setup/genric_runner.sh
 cd /opt/asimily/automation/ansible/site_setup/
+
+**Start CE-Comparison Run**
 bash genric_runner.sh -a 1 -x ce_cmprsn_role.yml
 
  1966  cd /opt/asimily/automation/ansible/site_setup/hosts
