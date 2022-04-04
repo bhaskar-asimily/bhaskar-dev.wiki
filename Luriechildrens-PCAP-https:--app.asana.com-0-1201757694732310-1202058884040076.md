@@ -1,4 +1,14 @@
 
+Packet Captures on specific OUIs at Lurie
+
+@Bhaskar Katukam for Lurie, Can you capture pcaps on the following IPs/MACs: Only on these 3 devices in a pcap:
+
+1. 10.254.131.212
+
+
+2.  ec:b1:d7:3b:84:6f
+3. 84:a9:3e:60:15:a5
+========================================================================
 https://app.asana.com/0/1201757694732310/1202058884040076
 
 
@@ -7,6 +17,14 @@ https://app.asana.com/0/1201757694732310/1202058884040076
 
 Facility
 Luriechildrens Edge 1 eno8
+
+
+6710.eno8
+
+6710.eno8
+
+
+============================================================
 
 3. 84:a9:3e:60:15:a5
 
