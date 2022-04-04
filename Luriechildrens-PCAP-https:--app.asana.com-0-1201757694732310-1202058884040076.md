@@ -5,6 +5,11 @@ Packet Captures on specific OUIs at Lurie
 
 1. 10.254.131.212
 
+Facility
+Luriechildrens Edge 2 eno7
+
+10.254.131.212
+
 
 2.  ec:b1:d7:3b:84:6f
 3. 84:a9:3e:60:15:a5
